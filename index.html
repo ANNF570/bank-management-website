@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bank Management System — Demo</title>
+    <style>
+         :root {
+            --blue: #0b66ff;
+            --dark: #0f1724;
+            --muted: #6b7280;
+            --accent: #00d4ff
+        }
+        
+        * {
+            box-sizing: border-box
+        }
+        
+        body {
+            font-family: Inter, Segoe UI, Arial;
+            margin: 0;
+            color: var(--dark);
+            background: linear-gradient(180deg, #f4f7fb, #eaf1ff)
+        }
+        
+        header {
+            background: linear-gradient(90deg, var(--blue), #2aa6ff);
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 28px auto;
+            padding: 0 18px
+        }
+        
+        h1 {
+            font-size: 38px;
+            margin: 0 0 6px
+        }
+        
+        p.lead {
+            color: #eef6ff;
+            opacity: .95;
+            margin: 6px 0 0
+        }
+        
+        .hero {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap
+        }
+        
+        .hero .left {
+            flex: 1;
+            min-width: 320px
+        }
+        
+        .hero .right {
+            flex: 0 0 420px
+        }
+        
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 6px 30px rgba(11, 102, 255, 0.08)
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background: var(--dark);
+            color: #fff;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600
+        }
+        
+        .secondary {
+            background: #ffffffaa;
+            color: var(--dark);
+            border: 1px solid #e6eefc;
+            padding: 10px 16px
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 22px
+        }
+        
+        .feature {
+            background: linear-gradient(180deg, #ffffff, #fbfdff);
+            padding: 18px;
+            border-radius: 10px;
+            border: 1px solid #eef6ff
+        }
+        
+        .feature h3 {
+            margin: 0 0 8px;
+            font-size: 16px
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 18px
+        }
+        
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid #e9f2ff
+        }
+        
+        footer {
+            margin: 40px 0 60px;
+            text-align: center;
+            color: var(--muted)
+        }
+        /* responsive */
+        
+        @media (max-width:900px) {
+            .features {
+                grid-template-columns: repeat(2, 1fr)
+            }
+            .gallery {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+        
+        @media (max-width:600px) {
+            .hero {
+                flex-direction: column
+            }
+            .hero .right {
+                flex: 1
+            }
+            .gallery img {
+                height: 160px
+            }
+            .features {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container hero">
+            <div class="left">
+                <h1>Bank Management System</h1>
+                <p class="lead">A desktop ATM &amp; banking simulator built with Java Swing. Login, Signup, Deposit, Withdraw, Mini-statements and more — polished UI for demos and learning.</p>
+                <div style="margin-top:18px">
+                    <a class="download-btn" href="https://github.com/ANNF570/bank-management" target="_blank">Download / View on GitHub</a>
+                    <a class="secondary" style="margin-left:10px" href="#screenshots">Screenshots</a>
+                </div>
+            </div>
+            <div class="right card" style="text-align:center">
+                <img src="/mnt/data/e08f58b6-f372-40d3-974b-2b17a9d8bb67.png" alt="Login screenshot" style="width:160px;height:160px;object-fit:contain;margin-bottom:8px">
+                <div style="font-weight:700;color:var(--dark);font-size:18px">Automated Teller Machine (ATM)</div>
+                <div style="color:var(--muted);font-size:13px;margin-top:8px">Java Swing • Ant • MySQL</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card" style="padding:22px">
+            <h2 style="margin-top:0">Key Features</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>Secure Login & Signup</h3>
+                    <div style="color:var(--muted)">Card-based login, PIN validation and user registration form with DOB and details.</div>
+                </div>
+                <div class="feature">
+                    <h3>Transactions</h3>
+                    <div style="color:var(--muted)">Deposit, Withdraw, Fast Cash, Mini-statement, PIN change and balance enquiry.</div>
+                </div>
+                <div class="feature">
+                    <h3>Nice UI Skins</h3>
+                    <div style="color:var(--muted)">Custom ATM-styled GUI backgrounds, images and responsive layouts for demo screens.</div>
+                </div>
+            </div>
+
+            <h2 style="margin-top:22px">Screenshots</h2>
+            <div id="screenshots" class="gallery">
+                <img src="signup1.png" alt="Signup page">
+                <img src="signup2.png" alt="Signup page2">
+                <img src="signup3.png" alt="Signup page3">
+                <img src="signin.png" alt="Signin page">
+                <img src="providing info.png" alt="Account details">
+                <img src="main page.png" alt="ATM main screen">
+                <img src="deposit.png" alt="Deposit screen">
+                <img src="withdraw.png" alt="Withdraw screen">
+                <img src="balance.png" alt="Balance screen">
+                <img src="fast cash.png" alt="fast cash screen">
+                <img src="mini statement.png" alt="mini statement screen">
+
+
+            </div>
+
+            <h2 style="margin-top:22px">How to run</h2>
+            <ol style="color:var(--muted)">
+                <li>Install Java JDK 17 (or later) and Apache Ant.</li>
+                <li>Clone the repo: <code>git clone https://github.com/ANNF570/bank-management.git</code></li>
+                <li>Open the project folder and run: <code>ant run</code></li>
+                <li>App will open as a desktop GUI (Swing JFrame).</li>
+            </ol>
+
+            <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap">
+                <a class="download-btn" href="https://github.com/ANNF570/bank-management" target="_blank">Download / GitHub</a>
+                <a class="secondary" href="#" onclick="alert('To deploy this website on Vercel: push these files to a GitHub repo and import the repo in Vercel.');return false;">Deploy instructions</a>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made by Akif • <a href="https://github.com/ANNF570/bank-management" target="_blank">GitHub</a></p>
+        </footer>
+    </main>
+
+</body>
+
+</html>
